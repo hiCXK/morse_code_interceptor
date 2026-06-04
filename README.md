@@ -1,12 +1,12 @@
-# 🚀 Morse Code Interceptor
+# Morse Code Interceptor
 
 > A real-time computer vision application that detects and decodes Morse code signals sent via mobile flashlights, featuring a futuristic sci-fi inspired GUI.
 
----
+<!-- --- -->
 
-## 📸 Demo
+<!-- ## 📸 Demo
 ![Demo Screenshot](assets/demo.png)
-*Example of the live video feed with Morse code detection and decoding.*
+*Example of the live video feed with Morse code detection and decoding.* -->
 
 ---
 
@@ -36,8 +36,7 @@
 morse-code-interceptor/
 │
 ├── morse_detector.py      # Core logic for detecting and decoding Morse code
-├── gui.py                  # Tkinter-based GUI with live video feed
-├── assets/                 # Images, demo screenshots, icons, etc.
+├── morse_gui.py                  # Tkinter-based GUI with live video feed
 ├── requirements.txt        # Python dependencies
 └── README.md               # Project documentation
 ```
@@ -75,7 +74,7 @@ pip install -r requirements.txt
 
 ### 2️⃣ Run the Application
 ```bash
-python gui.py
+python morse_gui.py
 ```
 
 ---
@@ -84,6 +83,7 @@ python gui.py
 ```txt
 opencv-python
 pillow
+
 ```
 
 ---
